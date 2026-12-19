@@ -1,0 +1,6 @@
+requests
+psutil
+pywin32
+browser-cookie3
+cryptography
+Pillow
